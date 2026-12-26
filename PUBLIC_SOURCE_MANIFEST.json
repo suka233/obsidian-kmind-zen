@@ -1,0 +1,9 @@
+{
+  "generatedAt": "2026-12-26T12:30:33.593Z",
+  "sourceCommit": "398a98c7586d5d13cf1feb457e24ecadb14c9ff6",
+  "sourceCommitShort": "398a98c75",
+  "pluginVersion": "0.39.0",
+  "minAppVersion": "1.6.0",
+  "proBaseUrl": "https://kmind.app",
+  "privateEngineSourceIncluded": false
+}
